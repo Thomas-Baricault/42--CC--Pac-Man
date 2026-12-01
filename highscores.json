@@ -1,0 +1,16 @@
+{
+    "highscores": [
+        {
+            "player_name": "Player 0",
+            "score": 1000000
+        },
+        {
+            "player_name": "Player 1",
+            "score": 73
+        },
+        {
+            "player_name": "Player 2",
+            "score": 42
+        }
+    ]
+}
